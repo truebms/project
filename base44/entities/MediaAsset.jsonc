@@ -1,0 +1,40 @@
+{
+  "name": "MediaAsset",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Dosya Ad\u0131"
+    },
+    "url": {
+      "type": "string",
+      "title": "URL"
+    },
+    "fileType": {
+      "type": "string",
+      "title": "Dosya Tipi",
+      "enum": [
+        "image",
+        "video",
+        "document"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "title": "Kaynak",
+      "enum": [
+        "blog",
+        "manual",
+        "contact"
+      ]
+    },
+    "relatedTitle": {
+      "type": "string",
+      "title": "\u0130li\u015fkili \u0130\u00e7erik"
+    }
+  },
+  "required": [
+    "url",
+    "fileType"
+  ]
+}

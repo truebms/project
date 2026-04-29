@@ -1,0 +1,103 @@
+{
+  "name": "BlogPost",
+  "type": "object",
+  "properties": {
+    "titleTr": {
+      "type": "string",
+      "title": "Ba\u015fl\u0131k (TR)"
+    },
+    "titleEn": {
+      "type": "string",
+      "title": "Title (EN)"
+    },
+    "contentTr": {
+      "type": "string",
+      "title": "\u0130\u00e7erik (TR)",
+      "format": "textarea"
+    },
+    "contentEn": {
+      "type": "string",
+      "title": "Content (EN)",
+      "format": "textarea"
+    },
+    "tag": {
+      "type": "string",
+      "title": "Etiket",
+      "enum": [
+        "Savunma",
+        "Sa\u011fl\u0131k",
+        "End\u00fcstri",
+        "Teknoloji",
+        "Haber"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "title": "Kategori",
+      "enum": [
+        "defense",
+        "health",
+        "industrial",
+        "all"
+      ]
+    },
+    "image": {
+      "type": "string",
+      "title": "G\u00f6rsel URL"
+    },
+    "date": {
+      "type": "string",
+      "title": "Tarih",
+      "format": "date"
+    },
+    "type": {
+      "type": "string",
+      "title": "\u0130\u00e7erik Tipi",
+      "enum": [
+        "article",
+        "video"
+      ],
+      "default": "article"
+    },
+    "published": {
+      "type": "boolean",
+      "title": "Yay\u0131nda",
+      "default": true
+    },
+    "seoTitleTr": {
+      "type": "string",
+      "title": "SEO Ba\u015fl\u0131k (TR)"
+    },
+    "seoTitleEn": {
+      "type": "string",
+      "title": "SEO Title (EN)"
+    },
+    "seoDescTr": {
+      "type": "string",
+      "title": "Meta A\u00e7\u0131klama (TR)"
+    },
+    "seoDescEn": {
+      "type": "string",
+      "title": "Meta Description (EN)"
+    },
+    "seoKeywords": {
+      "type": "string",
+      "title": "Anahtar Kelimeler"
+    },
+    "slug": {
+      "type": "string",
+      "title": "URL Slug"
+    },
+    "canonicalUrl": {
+      "type": "string",
+      "title": "Canonical URL"
+    }
+  },
+  "required": [
+    "titleTr",
+    "titleEn",
+    "tag",
+    "category",
+    "date"
+  ]
+}

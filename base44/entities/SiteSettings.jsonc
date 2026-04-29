@@ -1,0 +1,26 @@
+{
+  "name": "SiteSettings",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "title": "Anahtar"
+    },
+    "value": {
+      "type": "string",
+      "title": "De\u011fer"
+    },
+    "label": {
+      "type": "string",
+      "title": "Etiket"
+    },
+    "group": {
+      "type": "string",
+      "title": "Grup"
+    }
+  },
+  "required": [
+    "key",
+    "value"
+  ]
+}

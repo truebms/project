@@ -1,0 +1,66 @@
+{
+  "name": "ContactMessage",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Ad Soyad"
+    },
+    "company": {
+      "type": "string",
+      "title": "Kurum"
+    },
+    "email": {
+      "type": "string",
+      "title": "E-posta"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Telefon"
+    },
+    "sector": {
+      "type": "string",
+      "title": "Sekt\u00f6r"
+    },
+    "type": {
+      "type": "string",
+      "title": "Ba\u015fvuru T\u00fcr\u00fc",
+      "enum": [
+        "project",
+        "partner",
+        "info"
+      ]
+    },
+    "message": {
+      "type": "string",
+      "title": "Mesaj"
+    },
+    "fileUrls": {
+      "type": "array",
+      "title": "Ekler",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "title": "Durum",
+      "enum": [
+        "new",
+        "read",
+        "replied",
+        "archived"
+      ],
+      "default": "new"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Dahili Not"
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "message"
+  ]
+}
